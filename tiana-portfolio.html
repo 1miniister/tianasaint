@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Tiana Saint is a web designer and full stack developer who designs and redesigns websites across all platforms.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAABBklEQVR42sVWuw7DMAiMGfj/7/XUoZJF4TiI46geUJXCmeNlrqt95pxOnjknsbjX/7n7jO8Wy/1e5yn6kg7OfodQg9yhqktmau5fVXUKQtCXfTSzcFa2GDR9J1cWDCx65lfG410G0Cfh6Nw7xwD6JDw+zSq6wZhrZH1A5orA+HR62PXBvZxFvayTS9tR1k/mV9SBVTT4nCBTgWTbFp7AOECsMjKvM3BzbIcBmXqZ7SAoMNuQGYzk9/sgs7r/LkL9zqC8yhefdEzRByRKZY3uMMhe5mwWYQZZtfSrk+W/M2Hm7+lsOgJrOXIv+y7bdHY2NWjvssJ2zphDLuOWh7exzjvFvYOefQBKzEF9TynSawAAAABJRU5ErkJggg==">
+<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAACvklEQVR42s1ay47EIAwbOMz/fy+nOVSqEA/HNrQMh2q129IkToKdbfo8sEop1w/f77f++fPn67Z18Z4zpvOWXXf+iycrdpz3obagjmv/+xkCEnSPx97LojMO9BYw1oCnXnWDsZLMnwM44CjOqmK4w31/qda/5A8T3QO5VMeMuTahHfr5Kg6z/B7GvrdMqgpyJcn6i9vU157zMOveYZ07ZeOt9fV+U33lY1HbOvNqmwNDBG47VPSbZ5t9+JUN65toNZEzsqjHc38NXIEBCNgL7xP6k9etX1EquKK2IQCyfx2BYf/he1EmrQ8RWMRh2IuY6KSD2T9DQCqDbHeMLbEf7i9VQjqe/bgGQhCyHXu7b6hnAt7ZQcDjP4/2oj0qNmTUgJM+pdd47TITD9h6Xle8oc424rYHAVV/SfnDaOtVjYZjRiID9KQ6L3ujBtQKJuvBBIHRr5IPUj2QmCeDBUlMRu33+ORxTuKQ/6hMZsY3h28J9UY6zoLCuYGJwJCjkzzUY0chIxpGLZP9R5pBeL0PzCkA5lnKfkkDbEEgzNgYAbsGPASGFSgrMjz/2V4DoCOFu7EIgErAz0rnfVgD/RuTiiaDbD/lZCaeQ2/7dzW3yTXAnLvG3LPZk+k/q/UXMmGG1akajU0hkDkzZF84iYUGzfBBW51IOoHHStPyZOZ83P+g4Qx8sAa2xIWpsdUaAH56cyT1DA7KgNdEuzKHV5UNCPJkjjlrJDbWo0pqwM08zOtL6j79s0nlESQCKn/uYxfueT2YQ8UdalN1Rg3un2llwHNziEAYD5W34Dv7vzpzrvUv4dS5tNfTEAL2NI6MLp4vrU588Tmwck6HCIR8SbPe+7bJjl+hl+yDNy/Z8g0X9j9JMzmGuzNcCCsNZvYqnDzMl312/BZroJSincQqAjhaPMNV+VXc19c56WIvuu/8AWIZuILm0RFxAAAAAElFTkSuQmCC">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADWklEQVR42u3dwXLCMAxFUeiC//9eVt2yKFOCLVmyz11mMjTxvJFuRGrut8N4Pp//nvN4PP48//X4CfzcAOGAcGAa9119ItMPdvUSlQPCAeEA56jrNzv5h8oB4YBwgHP08A+VA9oKhAPo5xxX5wqzjkdczyuVHUXlgHBAOHCKc8zygFnnR/uQygFtBcIBzpHnFu9mANXmHBH+8e7eVQ5oKxAOcI75zpE5z1g1h+jiHyoHhAPCgR2cI3NuEU309XAOaCsQDnAO/jHqH5Xf/1A5IBwQDnR1juj3NqoRfV/R/qFyQDggHNjBObrPM0Y8Y9b6qBzQViAc4By3r5/Xd5pzXL3fkc9ROaCtQDhwunN88hw/8tzf3TMqf8+ickA4IBzo5Bw7fW8S7R+zPlPlgLYC4cApzrFq/4yT5x+cA9oKhAMnOscsn8B36zPLP1QOCAeEA9WdY9U+5aftz2HOAW0FwoHTnSPTP0auJ8Inrq5D9LqpHNBWIBw4cc6x6vxqfb3Lvh0qB4QDwoGKzlH5+5To71kq36/KAW0FwoGd5xzRvpL5dz/xjC7epnJAW4FwwJxjzTwjYj/QavfLOaCtQDhgzlHLVyp4xtX1mXW+ygHhgHDg9DnHaZhzQFuBcIBzrPcS/jF+XOWAtgLhwA7OYc5RxzM++XyVA9oKhAOdnCNzn4zovl7BM6L9T+WAtgLhwA7Okfm8vivmHNBWIBzgHHOepyP236zW10f+7qz1n+UfKgeEA8KBKs5xtf912T90FZnrwzmgrUA40Mk5KuwTutM+6KvWR+WAtgLhQHXnWOUN1eYHs84354C2AuEA55gz56j2e+6Z75dkXr/3OaCtQDiw85xjlR9E9PtZ84yRfr9qDqRyQFuBcKC6c2TS3W9W3e/V/dFVDmgrEA50co7M9yir0XGfNJUD2gqEAxWdY9XvnVbo06s8I/O4ygFtBcKBKs7RxT8yPaP7/IZzQFuBcKC6c1Sm2vsZI9dpzgFtBcKB050juv9F/N2RGUDEeyoVZhsqB7QVCAcqOke0H0SzypNGrifCh8w5oK1AOHDKnCOzj1Y7njnzuHqdKge0FQgHKjpHxPP61c9fNc/IfG/U+xzQViAcOMU5Ov5OSoX/m82cc8xaH5UD2gqEAxP5BTZsXVRxKjmCAAAAAElFTkSuQmCC">
+<title>Tiana Saint | Web Designer & Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Chakra+Petch:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--line:#666;--card:#121414;--mute:#8d8d8d;--dim:#666;--d:'Chakra Petch',sans-serif}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:#000;color:#fafafa;font:400 17px/1.45 Inter,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.lab,.btn,.nv a,.cnt,.n{font-family:var(--d);text-transform:uppercase}
+.lab{font-weight:700;font-size:15px}
+h2{font-weight:700;font-size:clamp(34px,4.1vw,64px);line-height:1.2}
+.g{color:var(--dim)}
+.sec{padding:140px 3vw}
+/* dither + corner brackets */
+.dither{background:radial-gradient(circle,#fff 34%,#0000 38%) 0 0/6px 6px}
+.br{position:relative;color:#fff}
+.br::after{content:"";position:absolute;inset:8px;pointer-events:none;mix-blend-mode:difference;--k:linear-gradient(currentColor,currentColor);background:var(--k) 0 0/14px 1px,var(--k) 0 0/1px 14px,var(--k) 100% 0/14px 1px,var(--k) 100% 0/1px 14px,var(--k) 0 100%/14px 1px,var(--k) 0 100%/1px 14px,var(--k) 100% 100%/14px 1px,var(--k) 100% 100%/1px 14px;background-repeat:no-repeat}
+/* buttons + nav */
+.btn{display:inline-block;padding:14px 24px;font-weight:700;font-size:14px;border:1px solid #fff;position:relative;transition:background .25s,color .25s}
+.solid{background:#fff;color:#000}.solid::after{content:"";position:absolute;top:0;right:0;border-top:10px solid #000;border-left:10px solid #0000}
+.solid{isolation:isolate;overflow:hidden}.solid::before{content:"";position:absolute;inset:auto 0 0;height:0;background:#000;z-index:-1;transition:height .3s}.solid:hover::before{height:100%}.solid:hover{color:#fff}.out:hover{background:#fff;color:#000}
+.nv{position:fixed;inset:0 0 auto;height:72px;z-index:9;display:flex;align-items:center;justify-content:space-between;padding:0 20px;background:#000;border-bottom:1px solid var(--line)}
+.nv div{display:flex;gap:40px}.nv a{font-weight:700;font-size:15px;color:var(--mute);transition:color .2s}.nv a:hover{color:#fff}
+.nv .logo{position:absolute;left:50%;transform:translateX(-50%) skewX(-10deg);font-weight:800;font-size:28px;color:#fff}
+.nv .btn{color:#fff;padding:14px 22px}.nv .btn:hover{color:#000}
+/* hero (pinned, scroll-driven) */
+.hero{height:300vh;--p:0}
+.stick{position:sticky;top:0;height:100vh;overflow:hidden}
+.fc{position:absolute;inset:0;width:100%;height:100%}
+.fx{opacity:calc(1 - var(--p)*2.4);transform:translateY(calc(var(--p)*-70px))}
+.h1{position:absolute;left:20px;top:21%;font-weight:700;font-size:clamp(48px,8.6vw,136px);line-height:.62;z-index:2}
+.h1 span{display:block;animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+.h1 .l2{color:#fafafa99;animation-delay:.15s;margin-top:.16em}#vb{font-style:normal}#vb::after{content:"";display:inline-block;width:.06em;height:.8em;margin-left:.07em;background:#fafafa;vertical-align:-.06em;animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.word{position:absolute;right:3vw;top:48%;font-weight:700;font-size:clamp(36px,7vw,110px);line-height:1;z-index:2;overflow:hidden}
+.word span{display:block;transition:transform .38s,opacity .38s}
+.tag{position:absolute;right:11vw;top:calc(48% + clamp(60px,12vw,170px));font-size:17px;max-width:240px;z-index:2}
+.meta{position:absolute;right:3vw;top:130px;text-align:right}
+.bar{position:absolute;inset:auto 0 0;height:130px;border-top:1px solid var(--line);background:#141414e6;display:flex;align-items:center;gap:6vw;padding:0 3vw;z-index:3;opacity:calc(1 - var(--p)*2.4)}
+.bar p{flex:1;max-width:520px;color:#ddd}
+@keyframes up{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:none}}
+/* services */
+.svc{position:sticky;top:0;z-index:1;height:100vh;display:flex;gap:16px;padding:110px 20px 40px}
+.svc-l{width:40%}.svc-l h2{margin:18px 0 40px}.svc-l p:last-child{max-width:460px;color:#ddd}
+.grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:12px;width:60%}
+.card{position:relative;background:var(--card);border:1px solid var(--line);padding:28px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.card .bg{position:absolute;inset:0;opacity:0;transition:opacity .5s;-webkit-mask:radial-gradient(circle at 70% 60%,#000,#0000 70%);mask:radial-gradient(circle at 70% 60%,#000,#0000 70%)}
+.card:hover .bg{opacity:.28}
+.card>*{position:relative}.card .bg{position:absolute}
+.n{font-weight:500;font-size:16px}.top{display:flex;justify-content:flex-start;align-items:center;gap:14px}.card .lgs{position:absolute;top:22px;right:22px;display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;max-width:62%;transition:transform .3s}.card .lgs img{width:calc(24px*var(--s,2));height:calc(24px*var(--s,2));image-rendering:pixelated}.card:hover .lgs{transform:translateY(-5px)}.cat{font:500 13px Inter,sans-serif;color:#8d8d8d;text-transform:uppercase;letter-spacing:.04em}
+.card h3{font-size:clamp(24px,2.6vw,40px);line-height:1.1;font-weight:500}
+.card p{color:#cfcfcf;margin-top:14px;max-height:0;opacity:0;overflow:hidden;transition:max-height .45s,opacity .45s}
+.card:hover p{max-height:90px;opacity:1}
+/* work (pinned horizontal scroll) */
+.whead{padding:60px 3vw 0;border-bottom:1px solid var(--line)}
+.whead h2{font-size:clamp(44px,8.2vw,128px);margin-top:70px}.whead .g{display:block;margin-left:6.5vw;margin-top:-.12em}
+.whead p{margin:-40px 0 40px auto;max-width:560px;color:#ddd}
+.hs{height:400vh}.hsk{position:sticky;top:0;height:100vh;overflow:hidden}
+.cnt{position:absolute;z-index:1;top:112px;left:50%;transform:translateX(-50%);display:flex;gap:16px;font-weight:700}
+.cnt span{color:var(--dim);transition:color .3s}.cnt .on{color:#fff}
+.track{display:flex;height:100vh;will-change:transform}
+.proj{flex:none;width:100vw;height:100vh;padding-top:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px}
+.shot{position:relative;width:min(924px,88vw);height:min(400px,42vh);color:#111;font-size:15px;overflow:hidden}
+.shot::after{mix-blend-mode:normal}
+.shot{background:#121414}.shot .ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:40px 16px 0}
+.shot .ph::before{content:"";position:absolute;left:0;right:0;top:0;height:34px;border-bottom:1px solid #444;background:radial-gradient(circle,#666 3px,#0000 3.5px) 14px 50%/12px 12px no-repeat,radial-gradient(circle,#666 3px,#0000 3.5px) 30px 50%/12px 12px no-repeat,radial-gradient(circle,#666 3px,#0000 3.5px) 46px 50%/12px 12px no-repeat}
+.shot .ph strong{font:700 clamp(22px,3.2vw,44px) var(--d);text-transform:uppercase;color:#fafafa}
+.shot .ph em{position:absolute;top:9px;left:72px;right:14px;font:500 12px Inter,sans-serif;font-style:normal;color:#8d8d8d;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.shot .ph::after{content:"Tap or click to open the live site";font:500 13px Inter,sans-serif;color:#8d8d8d}
+.shot iframe{position:absolute;left:0;top:0;width:1440px;height:700px;border:0;transform-origin:0 0;opacity:0;transition:opacity .6s;pointer-events:none}
+.shot b,.shot i{position:absolute;z-index:2;background:#000;color:#fafafa;padding:5px 12px;font-style:normal;font-weight:500;font-size:14px}.shot b{left:26px;top:46px;font-family:var(--d);text-transform:uppercase}.shot i{right:26px;bottom:26px}
+.vs{display:inline-block;margin-top:18px;font:700 14px var(--d);text-transform:uppercase;border-bottom:1px solid #fafafa;padding-bottom:3px}
+
+.pi{width:min(924px,88vw);padding:0 0 0 64px}.pi small{font:700 15px var(--d);text-transform:uppercase}.pi h3{font-size:clamp(30px,3.6vw,54px);font-weight:500;margin:14px 0 18px}.pi p{color:#ddd;max-width:440px}
+/* faq */
+.faq{display:grid;grid-template-columns:1fr 1.45fr;gap:4vw;padding:140px 20px}
+.faq h2{margin-top:18px}
+.fq details{border-bottom:1px solid var(--line)}.fq details:first-child{border-top:1px solid var(--line)}
+.fq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;font:600 clamp(17px,1.7vw,24px)/1.25 var(--d);text-transform:uppercase}
+.fq summary::-webkit-details-marker{display:none}.fq summary::after{content:"+";font-size:30px;line-height:1;transition:transform .3s}
+.fq details[open] summary::after{transform:rotate(45deg)}.fq p{color:#ccc;max-width:640px;padding:0 0 28px}
+/* process */
+.proc{position:relative;padding:0 3vw 140px}
+.proc h2{margin:18px 0 70px}
+.step{position:relative;background:var(--card);padding:36px 40px;margin-bottom:16px;display:flex;justify-content:space-between;align-items:center;min-height:200px}
+.step small{color:#ccc;font-size:15px}.step h3{font-size:clamp(28px,3.4vw,50px);font-weight:500;margin:10px 0}.step p{max-width:420px;color:#ddd}
+.step em{font:800 clamp(60px,9vw,140px)/1 var(--d);font-style:normal;color:var(--dim)}
+/* cta + footer */
+.cta{height:300vh;border-top:1px solid var(--line)}.cs{position:sticky;top:0;height:100vh;display:grid;place-items:center;text-align:center;overflow:hidden}
+.cta h2{margin-bottom:50px}
+footer.f{border-top:1px solid var(--line);padding:70px 3vw 40px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+.f h4{font:700 14px var(--d);color:var(--mute);margin-bottom:16px}.f a{display:block;margin:6px 0}.f a:hover{color:var(--mute)}.f small{grid-column:1/-1;color:var(--dim)}
+.f .mail{font:700 clamp(16px,2.1vw,30px) var(--d);overflow-wrap:anywhere}
+/* reveal for headings only */
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+#work,.faq,.proc,.cta,footer.f{position:relative;z-index:2;background:#000}
+::selection{background:#fafafa;color:#000}
+canvas{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+a,button,summary{touch-action:manipulation}
+a:focus:not(:focus-visible),summary:focus:not(:focus-visible){outline:none}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@supports(height:100svh){.stick,.hsk,.cs,.svc,.proj,.track{height:100svh}}
+@media(max-width:1100px){.shot iframe{display:none}}
+@media(max-width:800px){
+.nv{height:64px}.nv div{display:none}.nv .logo{position:static;transform:skewX(-10deg);font-size:24px}.nv .btn{padding:12px 16px}
+.hero{height:190vh;--hs:clamp(44px,15.5vw,76px)}.h1{top:15%;font-size:var(--hs)}.word{left:20px;right:auto;top:calc(15% + var(--hs)*1.62);font-size:var(--hs);text-align:left}.tag,.meta{display:none}.bar{height:96px;justify-content:space-between}.bar p{display:none}.bar .btn{padding:12px 18px}
+.svc{position:relative;height:auto;flex-direction:column;padding:90px 20px 60px}.svc-l,.grid{width:100%}.svc-l h2{margin-bottom:24px}.grid,footer.f{grid-template-columns:1fr}.grid{grid-template-rows:none}.card{min-height:200px}.card p{max-height:90px;opacity:1}
+.card .lgs{gap:6px}.card .lgs img{--s:1.5}.shot{height:auto;aspect-ratio:4/3}.proj{padding-top:120px;gap:22px}.whead{padding:50px 20px 0}.whead p{margin:20px 0 30px}.pi{padding-left:12px}.pi h3{margin:10px 0 12px}
+.faq{grid-template-columns:1fr;padding:80px 20px}.proc{padding:0 20px 90px}.step{padding:24px;flex-direction:column;align-items:flex-start;gap:6px;min-height:0}.step em{font-size:56px;margin-top:8px}
+.cs h2{font-size:clamp(34px,10vw,48px)}footer.f{padding:50px 20px 30px;gap:28px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="nv">
+  <div><a href="#hero">Home</a><a href="#services">Tools</a><a href="#work">Work</a></div>
+  <a class="logo" href="#hero">TIANA SAINT</a>
+  <a class="btn out" href="https://www.fiverr.com/tiana_saint" target="_blank" rel="noopener">Hire me &rsaquo;</a>
+</header>
+
+<section class="hero" id="hero">
+  <div class="stick">
+    <canvas id="fc" class="fc" role="img" aria-label="Tiana Saint, portrait"></canvas>
+    <h1 class="h1 fx" aria-label="I design and build websites"><span aria-hidden="true">I</span><span class="l2" aria-hidden="true"><i id="vb">DESIGN</i></span></h1>
+    <div class="word fx" aria-hidden="true"><span>WEBSITES</span></div>
+    <p class="tag fx">Care, clear communication and on-time delivery, every time.</p>
+    <p class="meta fx">[ Web designer ]<br>[ Full stack developer ]</p>
+    <div class="bar">
+      <span>Developer<br>Designer</span>
+      <p>I'm Tiana Saint, a web developer who builds websites people genuinely enjoy using. I design and redesign websites across all platforms, and I'm also a full stack developer.</p>
+      <a class="btn solid" href="https://www.fiverr.com/tiana_saint" target="_blank" rel="noopener">Start a project</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec svc" id="services">
+  <div class="svc-l">
+    <p class="lab">[ 01 ] Skills &amp; tools</p>
+    <h2 class="rv">The tools I work with</h2>
+    <p>From online stores to business sites, I work across the tools and platforms that fit your project.</p>
+  </div>
+  <div class="grid">
+    <article class="card"><i class="bg dither"></i><div class="lgs" style="--s:3"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAtUlEQVR42mNkwAE++cn9xybOq+KCVT1j3zxGbOJMpBiOD/wvSvpPlAXkGI7PEiYGGoNhaAHfpkeM5BqGLSVh9QE5luBKpjgNWhT5H2tqilvOyMjAwMAgtecfivwzFybi8wEuw2EA3XBcYlgtIMdwfHKj+YB0C2CpBBfAlVpwyTHhS4qkGITLYpwGcZ1vxppavhnWMlIcB7gMp0ocUNPw0XxAngX4UgmpKQinD7AZRI7hDAwMDABqHUN41w75NwAAAABJRU5ErkJggg==" alt="" width="24" height="24"></div><div class="top"><span class="n">01.0</span><span class="cat">Design</span></div><div><h3>Figma</h3><p>I design layouts and prototypes in Figma before anything gets built.</p></div></article>
+    <article class="card"><i class="bg dither"></i><div class="lgs" style="--s:2"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAABK0lEQVR42t1WsW3DMBA8CjIEJCk8gGykMrKMgRRawpXVegK36bxEOi0jqBJkDpAiNkCYAF1YMmiF/yIVpck1AkTw7//un6SAGwaAaL++EK6fEbPBWBsFF4RDFJoRs27wL/FDBrle/apUA2BRVPe4cWiA+Ineos86yORRsLNnK3h+e8Vs8+EV9HLIoRoZ3KaTIKZGWDUSMyvDyQgow05lPWiyCSFweUKB0t+bYMhstctGnUV/Y7KN712GZJlCNfLuSedBskwfKnMNmZNgUVSiOy5e9p83iQB8bd9HVRANDZDL5H72oyXqGz0PPCYGCVQjgUNOZuszgCyBPmvosgZa/TuZuL73IjDEfXkqa+ckUx3E3rvHtpOE4z6wAxpG/6BXglyvjP3MSImAfVwBHIdjXuWESjsAAAAASUVORK5CYII=" alt="" width="24" height="24"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAABCUlEQVR42mNkIAz+E5BnxCfJxEAcYCRkEKUW/CfF1cMLYHhVzffJf8qM/M9wa7Ms3FwWUrWzcOHW8ufbH7IjmWiA7Hq8PlDR5mKYlM1OlKF5U38yPLj/i6JkSjZgwZ7kGRke3P/FkDcVv2ZifMiCL8LuXP1DIJLZCZYqeFORijYXUcGAK/wJWkBsJJNdFuVN/UmLSEb1et5UCA3LRLA4UFBkQ/EhtkyG1QfIGQVmyKYeXtoEEa4IR3c92UGEGeHsJBUTRMcBLtcSkwjwWgDLbF5Z31CCCV+6J9KC/1hrxTtXv2EtrnGlILx1q5rv4//YlLBwsaAZ+B9n+JNUeUNquv9wbbc2yxClFwAtZ1+G03mC/wAAAABJRU5ErkJggg==" alt="" width="24" height="24"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAABR0lEQVR42u2WMWvCQBTH/4klYCJUFMGSUsiUWQSnzG6dQidXP4Jjv0DBj+CaMbNQ8AsUSj+CYD0MBNMMTSsHyTnIHYlBC02y5Y3v3r3f/f/3Dk76XT8wVBgyKo4aUANqQEkAShmCMAal7P+AIIzRNDZoGhsEYSxyxmiLW/MT+oDAtAgcNypPwXC8g+cnAIB+T4bnJ5jO9hnITRFbePPFvIuJrYnGE1srDlAUKZdLNy7FosW8CwCYzvYwRls4bpS76EKAp0cV/d6pBffftIgYgsIARZGwfrsH+dCFGs9PMBzvygFQykApQ6fdwMTWMhCuQr4299xXAFiuDmKtpcpw3AimRXKWnMfFKVquDsLX55evzLzzCeI5fUDEO+A1nXbjugIu+Xzj++tdbj0NS9cAgPTXr4JShu+f02Z+qks1LVXOvQ+p6m/LEWYvoXnaCkcHAAAAAElFTkSuQmCC" alt="" width="24" height="24"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAABD0lEQVR42sVVQRKEIAxLGR+j/38MfQ3Zgywitlp2xtmecFoKJGkE/hZKQsnnuhKruzTPdVN2DsqBGjey01BJaKGbNyKFD91EQACQfR2MNAWdzFOZpmBbRbCKzOC9PJJtfXPIrT5kcmlAAiJ7k5EDk1TubVqWwJrkCpGSIIAtVTJ5NLVIbbnajPUlFENReiPLcfDGAeznwXhhauRZwcD6TtaZTG87TsI2ITsGb/+F9MRdj+3oRU+WkknkwmZ+3R5bejLcWgyt95I+8cJDWe7w5/q80+3pe8W3NuxRFiyjNINuuoTl0HsQ3zC7O9uYP4C+8dGZfOdZi+uBWidcC0G5qiiTTV1aOP+z8Dzm17q34gM0EunI0jyUAwAAAABJRU5ErkJggg==" alt="" width="24" height="24"></div><div class="top"><span class="n">02.0</span><span class="cat">Interfaces</span></div><div><h3>Front end</h3><p>Clean, responsive interfaces built with HTML, CSS, JavaScript and React.</p></div></article>
+    <article class="card"><i class="bg dither"></i><div class="lgs" style="--s:2"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAA90lEQVR42rWVLRKDMBCF32Z6miocFscR0FWVVT0Fqieo7hHqsDgUR2GmmK0h/HSS7JLQtTv53mNf2BCEyu8vDvXbuqJQ36TAASC/PTlKwMLbuiKvy3EQRQwU5fySCS6V+SccAE57w5Nm7hXQBBpyzn25OU/nN80jSoU7BbuC1SHvhWP8LCGL7hPg3BVsjoC3jwv9wsVbpIFbMPclu+B+gXHYHvbVdep54O6QV86DcMfMZYGD4QBg5j92BZ9DS4RT1pBJvYqqZadyvNM5ZQ0BAGl3SwhuYdHvgeTc7p14AQd8PYakB8fnPOR6Y0SzcjWhRglIQpoRfQGD1JAr/WrPDQAAAABJRU5ErkJggg==" alt="" width="24" height="24"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAABYUlEQVR42u1UPW7CMBT+HAUxwEAukByhUti7eE6G0ANEUU/ACXwAjoBoDkAqERi6ZGEvEkegF6BDM1RIuEN5rpPaMLDmm+z3nt/v9wx06HAvmE0xnb3JtuxYn/8eypM6H3ZrVOWc3QygO9WdkcPDbo2Hx6d/Ol0PoBHM1Z2bHupZXoNkPfjjBEyewAFJQRgAZGIlJeupTBZioh7yOEUQRpc25FYZyanCj/dXVOWcubpzPdPpbIPPr28sxAQcQFXmysF+u1R2JCNbAPDHCfxxAg5Ix1Quj1Mc6zNGw35DHoSRsf+6bRBGDZ1jpZc8Yb9dNmSjYR/ewEFV5gjCSLVHt20n5eoXb+Dghfp8kWWiUPdjfYY3cMDj1EiATBSqQqJxY8g04EwU0Odiwu8Qc0xnG2PbaMiKr5lYScrGxvV2C4mepn1o0FQHBbpVgW3R2htt/Sp4/CzbjLi2fLavokOH+/ED1FvLuLFlCrsAAAAASUVORK5CYII=" alt="" width="24" height="24"></div><div class="top"><span class="n">03.0</span><span class="cat">Logic</span></div><div><h3>Back end</h3><p>The features and logic behind a site, written in Python and PHP.</p></div></article>
+    <article class="card"><i class="bg dither"></i><div class="lgs" style="--s:2"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAABEklEQVR42rVVSw6CMBScNj0OZzDRBXIKL+DOpTEsCGt3XMCFZwA3JJ6BI2j0EIS6KmlLW9qCk5A2EGbevE8egSeqNuXiftw+iO9/1JdcJq3alMuCiwQEuSAMiX5WQI9cJ6/alJ/vO6cTFhKNLS2H64YDwO30nLgjMYQy3p8er2+vvJOFWCyxL9i/iINqQECxTy4AgKYrwTGs00UEFFmSj+QAlPsiATnqUIiucgro5E1XKueqNai7QjlXm2SBLMmt3/QZsArMtWiW5CB+8fg5MOU6puhWAY7BKBLqgtpalIBaRUJalfm0qO5skYOYQgYJuNISMwfMloa6KxQ3oamZODDtWo5hfGIxu8BdA2jaZvpW+wHwDH6/nviOFgAAAABJRU5ErkJggg==" alt="" width="24" height="24"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAuklEQVR42rVVyQ3AIAwDqyOw/4TZoX1FQhTnKs0TEmPnojfHROS27scYvVVMRG4PPOLXWZAyiyqYY+gDGeBoqsDYtEOGtZgV8JX9C4OBegW07vUckfbcgUSVQgvrBXhKWLPgVDGZSjCn8oRabZphyQisSnBimFIKTqcJX4o5E2CdiEx6KvsJGjiz8dIU2bDqc33p88iCxPxiRoXH/jXJehAF2zHeEUVp/QaYmw+w789TlIr59dPPdpBlD50I36JGYENZAAAAAElFTkSuQmCC" alt="" width="24" height="24"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAeklEQVR42u1SWw7AIAjTnoH7n5A7uC8SRsChc8k+6BeRR0ultULh/2DmsVMrMTMPb4a8wyORpDcwI0ryRNRBRH11I90jcdSHaLAlnonQJFr9jeDEH3ni8FRgPV0lQ8bHN5eJ7KrZq7FisePrtn2RRTPrZj2nLC8UPsYFdFV8QbwyRY8AAAAASUVORK5CYII=" alt="" width="24" height="24"></div><div class="top"><span class="n">04.0</span><span class="cat">Stores &amp; sites</span></div><div><h3>Platforms</h3><p>Shopify, WordPress and Wix: online stores and business sites on the platforms you already use.</p></div></article>
+  </div>
+</section>
+
+<section id="work">
+  <div class="whead">
+    <p class="lab">[ 02 ] Selected work</p>
+    <h2 class="rv">WHAT I'VE<span class="g">BUILT</span></h2>
+    <p>Selected websites I've designed and built, shown as live previews.</p>
+  </div>
+  <div class="hs" id="hs"><div class="hsk">
+    <nav class="cnt"><span class="on">01</span><span>02</span><span>03</span><span>04</span></nav>
+    <div class="track" id="tr">
+      <a class="proj" href="https://noverr.netlify.app" target="_blank" rel="noopener"><div class="shot br"><span class="ph"><strong>Nova X</strong><em>noverr.netlify.app</em></span><iframe title="Nova X live preview" data-src="https://noverr.netlify.app" tabindex="-1" aria-hidden="true"></iframe><b>Agency</b><i>Live site</i></div><div class="pi"><small>[ Webflow replication · Agency site ]</small><h3>Nova X</h3><p>A social media marketing agency site with services, team profiles, FAQs and a contact page, built as clean standalone HTML.</p><span class="vs">Visit live site &nearr;</span></div></a>
+      <a class="proj" href="https://sterex.netlify.app" target="_blank" rel="noopener"><div class="shot br"><span class="ph"><strong>Setrex</strong><em>sterex.netlify.app</em></span><iframe title="Setrex live preview" data-src="https://sterex.netlify.app" tabindex="-1" aria-hidden="true"></iframe><b>SaaS</b><i>Live site</i></div><div class="pi"><small>[ Webflow replication · SaaS landing page ]</small><h3>Setrex</h3><p>A conversion-focused landing page for a money-management product, with feature sections, a pricing toggle, testimonials and FAQs.</p><span class="vs">Visit live site &nearr;</span></div></a>
+      <a class="proj" href="https://itsabeautyaffair.netlify.app" target="_blank" rel="noopener"><div class="shot br"><span class="ph"><strong>It's A Beauty Affair</strong><em>itsabeautyaffair.netlify.app</em></span><iframe title="It's A Beauty Affair live preview" data-src="https://itsabeautyaffair.netlify.app" tabindex="-1" aria-hidden="true"></iframe><b>Beauty</b><i>Live site</i></div><div class="pi"><small>[ Web design &amp; build · Salon website ]</small><h3>It's A Beauty Affair</h3><p>A luxury salon website with a full-screen hero, a treatment showcase and clear booking calls to action, designed for a calm, elegant feel.</p><span class="vs">Visit live site &nearr;</span></div></a>
+      <a class="proj" href="https://cuborg.netlify.app" target="_blank" rel="noopener"><div class="shot br"><span class="ph"><strong>Cub&#333;rg</strong><em>cuborg.netlify.app</em></span><iframe title="Cub&#333;rg live preview" data-src="https://cuborg.netlify.app" tabindex="-1" aria-hidden="true"></iframe><b>Studio</b><i>Live site</i></div><div class="pi"><small>[ Webflow replication · Creative studio ]</small><h3>Cub&#333;rg</h3><p>A bold website for a design studio, with services, a project showcase, skills and a contact section.</p><span class="vs">Visit live site &nearr;</span></div></a>
+    </div>
+  </div></div>
+</section>
+
+<section class="faq" id="faq">
+  <div><p class="lab">[ 03 ] FAQ</p><h2 class="rv">Questions, answered</h2></div>
+  <div class="fq">
+    <details open><summary>What do you build?</summary><p>I design and redesign websites across all platforms, from online stores to business sites. I'm also a full stack developer, so I can handle both the look and the code.</p></details>
+    <details><summary>Which platforms do you work on?</summary><p>Shopify, WordPress and Wix, as well as custom sites built with HTML, CSS, JavaScript, PHP, Python and React.</p></details>
+    <details><summary>How long does a website take?</summary><p>A simple one-page site usually takes a few days, and a multi-page site takes one to two weeks. The real timeline depends mostly on how quickly I get your content and feedback.</p></details>
+    <details><summary>How much does it cost?</summary><p>It depends on the number of pages and the features you need. After a short chat about your goals, I send a fixed quote so there are no surprises.</p></details>
+    <details><summary>What do you need from me to start?</summary><p>Your business name, your logo if you have one, the text you want on the site, your images, and a few websites you like. If something is missing, I can help you write or source it.</p></details>
+    <details><summary>Will my website work on phones?</summary><p>Yes. Every site I build is responsive, so it works on phones, tablets and desktops, and I test it before I hand it over.</p></details>
+    <details><summary>Which languages do you speak?</summary><p>I speak English, Spanish and French, so we can work in the language you're most comfortable with.</p></details>
+    <details><summary>How do I get started?</summary><p>Message me on Fiverr and tell me about your project. I'll reply with a few questions and a quote, and we start once we agree on the scope and price.</p></details>
+  </div>
+</section>
+
+<section class="sec proc">
+  <p class="lab">[ 04 ] How I work</p>
+  <h2 class="rv">A clear process</h2>
+  <div class="step br"><div><small>First step</small><h3>Discover</h3><p>We talk through your goals, your audience and your deadline.</p></div><em>01</em></div>
+  <div class="step br"><div><small>Second step</small><h3>Define</h3><p>I plan the structure, style and content before I design anything.</p></div><em>02</em></div>
+  <div class="step br"><div><small>Third step</small><h3>Build</h3><p>I design and code it, and share progress as I go.</p></div><em>03</em></div>
+  <div class="step br"><div><small>Last step</small><h3>Launch</h3><p>I test it on real devices, fix what's off and publish.</p></div><em>04</em></div>
+</section>
+
+<section class="cta"><div class="cs">
+  <canvas id="hc" class="fc"></canvas>
+  <div style="position:relative"><h2 class="rv">LET'S BUILD<br>TOGETHER</h2><a class="btn solid" href="https://www.fiverr.com/tiana_saint" target="_blank" rel="noopener">Start a project</a></div></div>
+</section>
+
+<footer class="f">
+  <div><h4>Hire me</h4><a class="mail" href="https://www.fiverr.com/tiana_saint" target="_blank" rel="noopener">fiverr.com/tiana_saint</a></div>
+  <div><h4>Quick links</h4><a href="#hero">Home</a><a href="#work">Work</a><a href="#services">Tools</a></div>
+  <div><h4>Social</h4><a href="https://www.fiverr.com/tiana_saint" target="_blank" rel="noopener">Fiverr</a></div>
+  <small>&copy; 2026 Tiana Saint. All rights reserved.</small>
+</footer>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],cl=v=>Math.min(1,Math.max(0,v));
+const hero=$('#hero'),hs=$('#hs'),tr=$('#tr'),cn=$$('.cnt span'),pv=$$('.shot iframe'),cta=$('.cta');
+let max=0,tick=false,lh=-1,lc=-1;
+const calc=()=>{max=(tr.children.length-1)*innerWidth;pv.forEach(f=>{const b=f.parentNode,w=innerWidth<=800?420:1440,k=b.clientWidth/w;f.style.width=w+'px';f.style.transform='scale('+k+')';f.style.height=(b.clientHeight/k)+'px'})};
+function upd(){tick=false;
+  const hp=cl(scrollY/(hero.offsetHeight-innerHeight));hero.style.setProperty('--p',hp);if(hp!==lh){lh=hp;sp=hp;draw(hp)}
+  const p=cl(-hs.getBoundingClientRect().top/(hs.offsetHeight-innerHeight));
+  tr.style.transform='translate3d('+(-max*p)+'px,0,0)';
+  const i=Math.round(p*(cn.length-1));cn.forEach((e,k)=>e.classList.toggle('on',k==i));
+  const nr=innerWidth>1100&&hs.getBoundingClientRect().top<innerHeight*1.5;pv.forEach((f,k)=>{const w=nr&&Math.abs(k-i)<=1;if(w!==!!f._on){f._on=w;if(w)f.src=f.dataset.src;else{f.src='about:blank';f.style.opacity=0}}});
+      const c=cl(-cta.getBoundingClientRect().top/(cta.offsetHeight-innerHeight));if(c!==lc){lc=c;cp=c;drawHands(c)}
+}
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});
+let rw=innerWidth,rh=innerHeight;addEventListener('resize',()=>{if(innerWidth===rw&&Math.abs(innerHeight-rh)<160)return;rw=innerWidth;rh=innerHeight;calc();fit();hfit();lh=lc=-1;upd()});addEventListener('load',()=>{calc();upd()});
+// hero: the first word is typed, deleted, and retyped
+const tw=$('#vb'),tws=['DESIGN','REDESIGN','BUILD'];let ti=0,tc=0,td=false;
+function type(){const w=tws[ti];tc+=td?-1:1;tw.textContent=w.slice(0,tc);let t=td?55:115;
+  if(!td&&tc===w.length){td=true;t=1900}else if(td&&tc===0){td=false;ti=(ti+1)%tws.length;t=380}
+  setTimeout(type,t)}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){tw.textContent='';setTimeout(type,700)}
+// heading reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.3});
+$$('.rv').forEach(e=>io.observe(e));
+
+// portrait scatter: dots break away from the head first and fall toward the next section
+const cv=$('#fc'),cx=cv.getContext('2d'),CELL=4,SZ=3.2,AL=[.8,.55,.3,.12];
+let IW=0,IH=0,N=0,X,Y,D,VX,VY,k=1,K=1,ox=0,oy=0,sp=0;
+const im=new Image();
+im.onload=()=>{IW=im.width;IH=im.height;const o=document.createElement('canvas');o.width=IW;o.height=IH;const c=o.getContext('2d');c.drawImage(im,0,0);const d=c.getImageData(0,0,IW,IH).data,gw=Math.floor(IW/CELL),gh=Math.floor(IH/CELL),cw=IW/gw,ch=IH/gh;
+  X=new Float32Array(gw*gh);Y=new Float32Array(gw*gh);D=new Float32Array(gw*gh);VX=new Float32Array(gw*gh);VY=new Float32Array(gw*gh);
+  for(let gy=0;gy<gh;gy++)for(let gx=0;gx<gw;gx++){const px=Math.floor((gx+.5)*cw),py=Math.floor((gy+.5)*ch);
+    if(d[(py*IW+px)*4+3]>128){X[N]=gx*cw;Y[N]=gy*ch;D[N]=.1+.5*(gy/gh)+Math.random()*.06;VX[N]=(Math.random()+Math.random()-1)*260;VY[N]=150+Math.random()*550;N++}}
+  fit()};
+im.src='data:image/webp;base64,UklGRoAFAABXRUJQVlA4THQFAAAvk8KKEA8w//M///Mf8PAtSZIlSZJt0R/Q//8l/QE/qJlFdPZD6MysBRDR/wng/4PaeYs80Tv03gVSfNBdn3iPujypAgKid+endXXyEQXVeXNGnAEVdXHyIz7Oi0NAEEBF3RvPqVNkznlroiioAnq8NqpTt6ky3a5NVFStAKprozp1z8q2eWd6pNZDUbVL4/Pelbl5Z4qoeimq7ozP+6o7r0xRtT5EtW5MqnPf1W1XpqJqvTQ6b8w890OdmxcmKmp9KKpujM/7rpvbfYno8VN0XhjVuZ86dRcmevwBnRfGcz/W6bwv9LrWttb7ffHrXj2nuy9A8VhrxdnjdfEdcJuAytRdlzMqoBOoiOq25Pdtft51IYjHqhVnRV0Xnw/cpgKiOm8LVJxRW0BAUNwWz6lOt82v87YAnXRufaRui8/z3KnOee62BPR1W48Q1GVRnftFz+2yRI8P9SGibouP+0XP3RboeVu1rQeA6rKozv2ij/OqBFH1UG9FVJfF553uq+d2WYAet1WrthUQdVl83KM63aOobncFImptg6ojoFp3xRN3eu7Rx213hQA617mtCui8Knii+6mP27wpQUCvD62CHq8KqILOc+5UVLddlXiu4rUKoGrdFDzBbb5v89x5U4IAOul5RfR8U0AUdJuP2yaobttNifdOolZA9HhT8AR0m7pTUd3pRQkgoI/bgN5viogC6N4V0LnNmxLvVesBoI8XRVEB1T0rMPd6UeJj1QNnj2tdFBEVEd2pD9vcdBclIJ6rVjz28aIoKuLjNlVkz07vSXyvIs6qdV4U8RH8fMydelGe4zmi4ngl7omim/hxiux06u4JUAXRV6DWerwnqtv8Oh/ZNh+vSRE1oK+cq1aR10TdNh/nTlXcNud5TaDaRt+BtraIuCXKTs+5Z1V2+nhJgta29Z2AtUZAl0Tbszr3qsJOz10SeOt5rVVAbQuoG6LA3tW9q7LTczfkbFtHH1cNqLUAuh6KyN6d+6zu0cfb8dyH9bjWakG1BhBXQxGRfXXuqzK3KaLirYj3HqJtva8aEJ1A/Of/cCoislNx29xndW6b4ol6Jb7HY9s611otqNYCin/6byUiIqIiwn6sTLepqIh4IX65rY9rQdUKiP/OP5GIzwj4vJ+qzW1+RL0Ov13rXGttQaMTiP/KP5GHJz6IqPuhojrnIyJ6G+KX++kAggog/rN/OER8BV/nvrqpTDfPKaJeh+eIM5774RpQtCqKx26DgM/4jNicc6fbVKfOd0C8DL/e+rwBFPTKf+NfSPEdP+7Hvm5zcyqgl+Ex4jme29p63SQoeuexyyAgnogf99VtnvN5TgXxLsSvr/V1BFT0ymN3AQV8xY/7qahuOrd5AnoV4jkgznhsW+v5gKioWuM/+IdDBFRU/Liv7vCc57apgt6F369trXMbUFHRM/+FfyEVUfH7fio+brpTFfUyPAfEGWe9VD100uOqOLsKgoeCgu/7qeLj1J2K/O4f7j9Y29qqtgGd9Lgi/vm/j4CKiorv++i2ierUPTtFvArfAyIg6q2e+rhqRUB3wQcR/L6fKjrPPSuiXoXfr5c6ODvpccQ///cRQUDwh/uh5+Y296iiehO+R0RA1IcegD4eK/7Bv5fg4Ynvb+5BdOq2efh6GX67XlbbOCuq1lrFv/73EfHFH+6HKrrptrltzvMm/DQgzvjQAdDrWmtF/IN/LfHF7x8eFXBz7tkp4mX49T60jbPHda6Kf/1PJHp44ut+6OOce/cRL8NPIyL6AWfPD538q38rX/y+Hyo+zr2r4nX43XrpgeceV62C+Kf/PgKeD37eD1XUfXaqeBF+MyKiH/DY41rbKv7Vv5UvouLrDxSROfeugjcA';
+function fit(){if(!IW)return;const vw=cv.clientWidth||innerWidth,vh=cv.clientHeight||innerHeight;K=Math.min(devicePixelRatio||1,1.5);cv.width=vw*K;cv.height=vh*K;
+  const fw=vw<=800?vw*1.18:Math.min(vw*.56,vh*.85,780);ox=(vw-fw)/2;oy=vh-Math.min(vh*.1,100)-fw*IH/IW;k=fw/IW;draw(sp)}
+function draw(s){if(!N)return;const W=cv.width,sz=SZ*k*K;cx.clearRect(0,0,W,cv.height);cx.fillStyle='#fafafa';
+  const st=new Path2D(),b=[new Path2D(),new Path2D(),new Path2D(),new Path2D()];
+  for(let i=0;i<N;i++){const t=(s-D[i])/.33;
+    if(t<=0)st.rect((ox+X[i]*k)*K,(oy+Y[i]*k)*K,sz,sz);
+    else if(t<1)b[Math.min(3,t*4|0)].rect((ox+(X[i]+VX[i]*t)*k)*K,(oy+(Y[i]+VY[i]*t*t)*k)*K,sz,sz)}
+  cx.fill(st);b.forEach((q,j)=>{cx.globalAlpha=AL[j];cx.fill(q)});cx.globalAlpha=1}
+// dotted hands rise from the bottom of the closing section
+const hc=$('#hc'),hx=hc.getContext('2d'),hsp=document.createElement('canvas'),him=new Image();
+let cp=0,hd=1,hw=0,hh=0,HG=0,HR=0,HV=null;
+him.onload=()=>{HG=him.width;HR=him.height;const o=document.createElement('canvas');o.width=HG;o.height=HR;const c=o.getContext('2d');c.drawImage(him,0,0);HV=c.getImageData(0,0,HG,HR).data;hfit()};
+him.src='data:image/png;base64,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';
+function hfit(){const vw=hc.clientWidth||innerWidth,vh=hc.clientHeight||innerHeight;hd=Math.min(devicePixelRatio||1,1.5);hc.width=vw*hd;hc.height=vh*hd;if(!HV)return;
+  const cw=vw/(vw<=800?150:175)*hd,ch=cw*1.25;hsp.width=Math.ceil(HG*cw);hsp.height=Math.ceil(HR*ch);hw=hsp.width;hh=hsp.height;
+  const g=hsp.getContext('2d');g.fillStyle='#fafafa';
+  for(let r=0;r<HR;r++)for(let c=0;c<HG;c++){const v=Math.round(HV[(r*HG+c)*4]/25);if(!v)continue;const q=cw*(.2+.65*v/9);g.fillRect(c*cw+(cw-q)/2,r*ch+(ch-q)/2,q,q)}
+  drawHands(cp)}
+function drawHands(c){if(!hw)return;const W=hc.width,H=hc.height,ea=t=>1-Math.pow(1-Math.max(0,Math.min(1,t)),3),y0=H,y1=H*(innerWidth<=800?.7:.37),x=(W-hw)/2,m=Math.floor(hw/2),sp=W*(innerWidth<=800?.05:innerWidth<=1100?.1:.05);
+  hx.clearRect(0,0,W,H);
+  hx.drawImage(hsp,0,0,m,hh,x-sp,y0+(y1-y0)*ea(c/.75),m,hh);
+  hx.drawImage(hsp,m,0,hw-m,hh,x+m+sp,y0+(y1-y0)*ea((c-.1)/.75),hw-m,hh)}
+hfit();
+pv.forEach(f=>f.addEventListener('load',()=>{if(f._on)f.style.opacity=1}));
+calc();upd();
+</script>
+</body>
+</html>
